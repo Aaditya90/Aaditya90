@@ -2,51 +2,65 @@
 
 # 👋 Hi, I'm Aditya Mishra
 
-### 💻 Full Stack Web Developer | React Developer | Python Developer
+### 📊 Data Analyst | Python • SQL • Power BI • Excel
 
-> 🚀 Building modern web applications with clean code and great user experience.
+*Turning raw data into clear insights and better decisions.*
 
 </div>
 
 ---
 
-# 🚀 About Me
+## 🚀 About Me
 
-- 💻 Passionate about Full Stack Web Development
-- 🌱 Currently mastering React & FastAPI
-- 🔥 Love solving real-world problems through code
-- 📚 Continuously learning new technologies
-- 🎯 Goal: Become a Software Engineer in a top tech company
-
-
-
-### Skills & Technologies 🛠️
-
-**Frontend Development:**
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-
-**Backend Development:**
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**Databases:**
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Languages, Core Concepts & Tools:**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-0052CC?style=for-the-badge&logo=json-web-tokens&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+- 🔍 I enjoy cleaning, exploring and visualizing data to answer real-world questions
+- 🌱 Currently strengthening my SQL, Python and Power BI skills
+- 💻 Background in web development with React and FastAPI
+- 🎯 Goal: To work as a Data Analyst where data drives decisions
 
 ---
 
-### My Down Time ☕
+## 🛠️ Tech Stack
 
-![Netflix](https://img.shields.io/badge/Netflix-E50914?style=flat-square&logo=netflix&logoColor=white)
-![Spotify](https://img.shields.io/badge/Spotify-1ED760?style=flat-square&logo=spotify&logoColor=white)
-![Steam](https://img.shields.io/badge/Steam-000000?style=flat-square&logo=steam&logoColor=white)
+**Languages & Querying**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Analysis & Visualization**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+
+**Tools**
+
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 📈 What I Do
+
+| Area | Work |
+|---|---|
+| 🧹 Data Cleaning | Handling missing values, duplicates and formatting |
+| 🔎 Exploratory Analysis | Finding trends, patterns and outliers |
+| 🗄️ SQL Analysis | Joins, aggregations, subqueries and window functions |
+| 📊 Dashboards | Interactive reports in Power BI and Excel |
+
+---
+
+## 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+
+<div align="center">
+
+⭐ *Data tells a story. I help people read it.*
+
+</div>
